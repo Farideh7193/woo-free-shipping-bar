@@ -1,0 +1,38 @@
+.wfsb {
+	--wfsb-track: #e6e6e6;
+	--wfsb-bar: #2f7d32;
+	margin: 0 0 1.25rem;
+}
+
+.wfsb__message {
+	font-size: 0.95em;
+	margin: 0 0 0.5rem;
+}
+
+.wfsb__track {
+	background: var(--wfsb-track);
+	border-radius: 999px;
+	height: 8px;
+	overflow: hidden;
+}
+
+.wfsb__bar {
+	background: var(--wfsb-bar);
+	border-radius: inherit;
+	height: 100%;
+	transition: width 250ms ease;
+}
+
+.wfsb--done .wfsb__bar {
+	background: var(--wfsb-bar);
+}
+
+.wfsb--mini {
+	margin-bottom: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wfsb__bar {
+		transition: none;
+	}
+}

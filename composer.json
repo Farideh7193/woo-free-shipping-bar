@@ -1,0 +1,22 @@
+{
+	"name": "farideh/woo-free-shipping-bar",
+	"description": "Free shipping progress bar for WooCommerce with unit-tested calculation logic.",
+	"type": "wordpress-plugin",
+	"license": "MIT",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^12.0"
+	},
+	"autoload": {
+		"classmap": ["includes/"]
+	},
+	"scripts": {
+		"test": "phpunit",
+		"lint": "find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l"
+	},
+	"config": {
+		"sort-packages": true
+	}
+}
